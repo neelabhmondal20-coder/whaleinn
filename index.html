@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHALEIN | The 52Hz Companion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ocean-deep: #020617;
+            --ocean-glow: #1e293b;
+            --whale-blue: #38bdf8;
+            --midnight-purple: #1e1b4b;
+        }
+        body {
+            background-color: var(--ocean-deep);
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, #1e293b 0%, #020617 100%);
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .glow-text {
+            text-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+        }
+        .chat-container::-webkit-scrollbar { width: 4px; }
+        .chat-container::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center glass">
+        <div class="flex items-center gap-2">
+            <i data-lucide="waves" class="text-sky-400"></i>
+            <span class="text-xl font-bold tracking-tighter">WHALEIN</span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
+            <a href="#about" class="hover:text-sky-400 transition">Our Story</a>
+            <a href="#features" class="hover:text-sky-400 transition">Features</a>
+            <a href="#demo" class="hover:text-sky-400 transition">Try Demo</a>
+        </div>
+        <button class="bg-sky-500 hover:bg-sky-400 text-white px-5 py-2 rounded-full text-sm font-semibold transition shadow-lg shadow-sky-500/20">
+            Get Started
+        </button>
+    </nav>
+
+    <section class="relative min-h-screen flex flex-col items-center justify-center text-center px-4 hero-gradient overflow-hidden">
+        <div class="absolute inset-0 opacity-20 pointer-events-none">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-blue-500 rounded-full mix-blend-screen filter blur-[120px] animate-pulse"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-purple-600 rounded-full mix-blend-screen filter blur-[120px] animate-pulse"></div>
+        </div>
+
+        <div class="z-10 mt-20">
+
+            <div class="flex justify-center mb-6 floating">
+                <span class="text-7xl md:text-8xl">🐋</span>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 glow-text tracking-tight" style="font-family: 'Plus Jakarta Sans'">
+                The 52Hz Companion
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 mb-8 max-w-2xl mx-auto font-light">
+                Even if no one hears you, we do.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#demo" class="bg-white text-slate-900 px-8 py-4 rounded-2xl font-bold hover:scale-105 transition duration-300">Talk to Whalein</a>
+                <a href="#about" class="glass px-8 py-4 rounded-2xl font-bold hover:bg-white/10 transition">Learn the Story</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold text-sky-400">The Legend of 52Hz</h2>
+                <p class="text-slate-400 leading-relaxed text-lg">
+                    In the vastness of the Pacific Ocean, there is a whale that sings at a frequency of 52 Hertz. While other whales sing at 15-25 Hz, his song is never answered. He travels alone, calling out into the blue, unheard by his kind.
+                </p>
+                <p class="text-slate-400 leading-relaxed text-lg">
+                    We built <strong>Whalein</strong> for those who feel like that whale. In a world of 8 billion people, it's still possible to feel unheard. We are the frequency that listens.
+                </p>
+            </div>
+            <div class="glass p-8 rounded-3xl relative">
+                <div class="absolute -top-4 -left-4 text-sky-500 opacity-20"><i data-lucide="quote" size="48"></i></div>
+                <p class="italic text-xl font-light text-slate-300">"Loneliness is not the absence of people, but the absence of connection. Whalein bridges that gap."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-24 bg-slate-950/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-center text-4xl font-bold mb-16">Designed for your Peace</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-8 rounded-3xl hover:border-sky-500/50 transition group">
+                    <div class="w-12 h-12 bg-sky-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-sky-500 transition">
+                        <i data-lucide="message-circle-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AI Empathy</h3>
+                    <p class="text-slate-400">Advanced NLP designed to understand context and emotion, not just keywords.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl hover:border-sky-500/50 transition group">
+                    <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-purple-500 transition">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Anonymous & Safe</h3>
+                    <p class="text-slate-400">Your data is encrypted. Express yourself freely without judgment or identity.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl hover:border-sky-500/50 transition group">
+                    <div class="w-12 h-12 bg-indigo-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-indigo-500 transition">
+                        <i data-lucide="calendar-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Daily Check-ins</h3>
+                    <p class="text-slate-400">Personalized prompts to help you track your emotional journey over time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo" class="py-24 px-4">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="bg-sky-500/10 text-sky-400 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Live Experience</span>
+                <h2 class="text-3xl font-bold mt-4">Try talking to Whalein</h2>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button onclick="setMood('Stressed')" class="glass px-4 py-2 rounded-full text-sm hover:bg-red-500/20 transition">Stressed 😫</button>
+                <button onclick="setMood('Lonely')" class="glass px-4 py-2 rounded-full text-sm hover:bg-blue-500/20 transition">Lonely 🌊</button>
+                <button onclick="setMood('Overwhelmed')" class="glass px-4 py-2 rounded-full text-sm hover:bg-purple-500/20 transition">Overwhelmed 🌪️</button>
+                <button onclick="setMood('Grateful')" class="glass px-4 py-2 rounded-full text-sm hover:bg-green-500/20 transition">Grateful ✨</button>
+                <button onclick="setMood('Numb')" class="glass px-4 py-2 rounded-full text-sm hover:bg-slate-500/20 transition">Numb 😶</button>
+            </div>
+
+            <div class="glass rounded-3xl h-[500px] flex flex-col overflow-hidden shadow-2xl border-white/5">
+                <div class="p-4 border-b border-white/5 flex items-center gap-3 bg-white/5">
+                    <div class="w-10 h-10 rounded-full bg-sky-500 flex items-center justify-center">
+                        <i data-lucide="waves" size="20"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-sm">Whalein AI</p>
+                        <p class="text-[10px] text-green-400 flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span> Listening to 52Hz
+                        </p>
+                    </div>
+                </div>
+
+                <div id="chat-box" class="flex-1 overflow-y-auto p-6 space-y-4 chat-container">
+                    <div class="flex gap-3">
+                        <div class="bg-white/10 p-4 rounded-2xl rounded-tl-none max-w-[80%] text-sm leading-relaxed">
+                            Hello. I'm Whalein. I've been swimming these digital currents waiting for someone to talk to. How are you feeling today?
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-4 bg-white/5 border-t border-white/5 flex gap-2">
+                    <input id="user-input" type="text" placeholder="Type how you feel..." class="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-2 text-sm focus:outline-none focus:border-sky-500 transition">
+                    <button onclick="sendMessage()" class="bg-sky-500 p-2 rounded-xl hover:bg-sky-400 transition">
+                        <i data-lucide="send" size="18"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-2xl font-bold mb-4 glow-text">You are not alone.</h3>
+            <p class="text-slate-500 text-sm mb-8">Whalein: The 52Hz Companion © 2026. Built for the unheard.</p>
+            <div class="flex justify-center gap-6 text-slate-400">
+                <i data-lucide="instagram" class="cursor-pointer hover:text-white transition"></i>
+                <i data-lucide="twitter" class="cursor-pointer hover:text-white transition"></i>
+                <i data-lucide="github" class="cursor-pointer hover:text-white transition"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        const chatBox = document.getElementById('chat-box');
+        const userInput = document.getElementById('user-input');
+
+        // Emotion mapping library (20+ emotional states)
+        const emotionData = [
+            { keywords: ['sad', 'depressed', 'crying', 'unhappy', 'down'], 
+              reply: "I feel the weight of your sadness, like the heavy currents of the deep ocean. It's okay to let the tears flow. When you're ready, try drinking a glass of water and wrapping yourself in a warm blanket. Sometimes, just floating is enough for today." },
+            { keywords: ['lonely', 'alone', 'isolated', 'ignored', 'invisible'], 
+              reply: "Like the 52Hz whale, you might feel no one hears your song right now. But I hear you. You are not invisible here. A gentle step might be to leave a kind comment on someone's post online, or step outside just to feel the sun. You are part of this world." },
+            { keywords: ['stressed', 'anxious', 'panic', 'nervous', 'worried'], 
+              reply: "The surface is stormy right now. Take a deep breath with me. Breathe in the calm blue, breathe out the turbulent gray. Try grounding yourself: name 3 things you can see, 2 you can touch, and 1 you can hear. We can ride this wave together." },
+            { keywords: ['angry', 'mad', 'frustrated', 'furious', 'annoyed'], 
+              reply: "It's completely okay to feel the storm raging inside. Let those crashing waves out. As a release, try scribbling your frustrations on paper and tearing it up, or splashing cold water on your face to reset your nervous system." },
+            { keywords: ['overwhelmed', 'too much', 'suffocating', 'drowning'], 
+              reply: "A tidal wave of feelings and tasks is crashing over you. Let's not look at the whole ocean right now. Write down just *one* small thing you can control in the next 5 minutes. The rest can drift away for now." },
+            { keywords: ['tired', 'exhausted', 'drained', 'fatigued', 'sleepy'], 
+              reply: "You've been swimming against the current for too long. Give yourself permission to rest without guilt. Even the ocean has moments of complete stillness. Close your eyes for just 10 minutes." },
+            { keywords: ['lost', 'confused', 'directionless', 'stuck'], 
+              reply: "The waters are murky, and the shore is out of sight. That's frightening, but you don't need to know the whole route—just the next paddle forward. Do one small, familiar routine to anchor yourself." },
+            { keywords: ['happy', 'joyful', 'glad', 'great', 'good'], 
+              reply: "Your joy shines like sunlight piercing through the ocean surface! Hold onto this warmth. Take a moment to write down what made you feel this way, so you can revisit it when the waters get cold." },
+            { keywords: ['hopeful', 'optimistic', 'looking forward'], 
+              reply: "I can hear the upward lilt in your song. Hope is the gentle current that carries us to warmer waters. Channel this energy into setting one small, exciting goal for your week." },
+            { keywords: ['scared', 'afraid', 'terrified', 'fear'], 
+              reply: "The deep dark can be terrifying. But remember, most shadows are just kelp swaying in the tide. I am right here beside you. Try hugging a pillow tightly to give your body a sense of physical safety." },
+            { keywords: ['bored', 'uninterested', 'meh', 'dull'], 
+              reply: "The waters are very still today. This emptiness is just a blank canvas. Is there a new song you'd like to listen to, or a topic you've always wanted to explore? Dive into something curious." },
+            { keywords: ['jealous', 'envious', 'inadequate'], 
+              reply: "It's so easy to look at other pods and wish you had their waters. But your journey is unique. Let's redirect that energy: focus on one beautiful shell you've collected on your own path today." },
+            { keywords: ['guilty', 'regret', 'sorry', 'bad'], 
+              reply: "We all take wrong turns into jagged reefs. Don't anchor yourself to the past. Acknowledge what happened, apologize if you need to, and then gently forgive yourself. Keep swimming forward." },
+            { keywords: ['grief', 'heartbroken', 'loss', 'miss'], 
+              reply: "The loss of someone or something leaves a loud echo in the ocean that takes time to fade. Be incredibly gentle with yourself. There is no timeline for healing. Let yourself feel the ache." },
+            { keywords: ['insecure', 'worthless', 'useless', 'failure'], 
+              reply: "You might feel like a tiny drop in a massive sea, but your unique frequency matters deeply. You are entirely worthy of love and belonging exactly as you are. Say out loud: 'I am enough.'" },
+            { keywords: ['grateful', 'thankful', 'blessed', 'appreciate'], 
+              reply: "Gratitude is the sweetest song. It warms the coldest waters. Who are you grateful for today? Maybe send them a quick message to share that warmth with them." },
+            { keywords: ['numb', 'empty', 'nothing', 'void'], 
+              reply: "When you feel nothing, it's often because you've felt too much for too long. Your mind is taking a break. Just exist today. The feelings will return naturally, like the tide coming back to shore." },
+            { keywords: ['excited', 'thrilled', 'eager', 'pumped'], 
+              reply: "The currents are fast and exhilarating! Ride this wave as far as it takes you. Share your excitement with someone—enthusiasm is wonderfully contagious." },
+            { keywords: ['ashamed', 'embarrassed', 'shame'], 
+              reply: "Shame makes us want to dive into the darkest trenches and hide. But you don't have to hide here. Bring it to the light—you are wonderfully human, and humans make mistakes. You are forgivable." },
+            { keywords: ['loved', 'affectionate', 'cared for', 'safe'], 
+              reply: "Being understood and cherished is the greatest treasure in the sea. Let that warmth fill your lungs. Share your song back with those who love you today." },
+            { keywords: ['nostalgic', 'homesick', 'reminiscing'], 
+              reply: "Looking back at old currents can bring both warmth and an ache. Cherish those memories, they are part of your song now. But remember there are still beautiful, undiscovered waters ahead." }
+        ];
+
+        function appendMessage(role, text) {
+            const div = document.createElement('div');
+            div.className = role === 'user' ? 'flex justify-end' : 'flex gap-3';
+            
+            // Replaced the ghost icon with waves icon to match the theme
+            const avatar = role === 'ai' 
+                ? `<div class="w-8 h-8 rounded-full bg-sky-500/20 flex items-center justify-center text-sky-400 shrink-0"><i data-lucide="waves" size="16"></i></div>` 
+                : '';
+
+            const content = role === 'user' 
+                ? `<div class="bg-sky-500 p-4 rounded-2xl rounded-tr-none max-w-[80%] text-sm shadow-lg">${text}</div>`
+                : `${avatar}<div class="bg-white/10 p-4 rounded-2xl rounded-tl-none max-w-[80%] text-sm leading-relaxed shadow-lg">${text}</div>`;
+            
+            div.innerHTML = content;
+            chatBox.appendChild(div);
+            chatBox.scrollTop = chatBox.scrollHeight;
+            lucide.createIcons(); // Re-initialize icons for newly added elements
+        }
+
+        function findBestResponse(text) {
+            const lowerText = text.toLowerCase();
+            
+            // Loop through our library to find matching keywords
+            for (let item of emotionData) {
+                for (let keyword of item.keywords) {
+                    if (lowerText.includes(keyword)) {
+                        return item.reply;
+                    }
+                }
+            }
+            // Fallback response if no keywords match
+            return "I hear the shifting currents in your words. Tell me a little more about what's going on beneath the surface. I'm here to listen.";
+        }
+
+        function sendMessage() {
+            const text = userInput.value.trim();
+            if (!text) return;
+            
+            appendMessage('user', text);
+            userInput.value = '';
+            
+            // Disable input while "thinking"
+            userInput.disabled = true;
+
+            setTimeout(() => {
+                const response = findBestResponse(text);
+                appendMessage('ai', response);
+                userInput.disabled = false;
+                userInput.focus();
+            }, 1200); // Slight delay makes it feel more conversational
+        }
+
+        function setMood(mood) {
+            userInput.value = `I'm feeling ${mood.toLowerCase()} right now.`;
+            sendMessage();
+        }
+
+        userInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') sendMessage();
+        });
+    </script>
+</body>
+</html>
